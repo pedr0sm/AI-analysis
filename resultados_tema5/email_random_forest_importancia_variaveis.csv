@@ -1,0 +1,17 @@
+﻿variavel,importancia
+num__dominio_remetente_corresponde_marca,0.2698207984027727
+num__spf_dkim_valido,0.24821420510442924
+num__pede_dados_pessoais,0.17308790539680907
+num__comprimento_corpo,0.13182371962663067
+num__n_palavras_urgencia,0.07724050323194519
+num__n_links,0.04326984925095635
+num__url_com_ip,0.028701381620867644
+num__usa_https,0.011053912110543617
+cat__tipo_anexo_.html,0.004735275092943405
+cat__tipo_anexo_.docx,0.0025029309139573187
+cat__tipo_anexo_sem_anexo,0.002282270301308984
+num__anexo,0.0019638126204271087
+cat__tipo_anexo_.xlsx,0.0019601318106710424
+cat__tipo_anexo_.pdf,0.0015327278074220736
+cat__tipo_anexo_.zip,0.0009852725829768087
+cat__tipo_anexo_.docm,0.000825304125338768

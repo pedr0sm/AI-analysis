@@ -1,0 +1,6 @@
+﻿Conjunto,Modelo,Limiar,TN,FP,FN,TP,Precisao,Recall,F1,Custo_FP_unitario,Custo_FN_unitario,Custo_total_ilustrativo,Limiar_escolhido,Empatado_no_custo_minimo
+email,Regressão Logística,0.3,54,5,3,28,0.8484848484848485,0.9032258064516129,0.875,1,10,35,True,True
+email,Regressão Logística,0.4,57,2,5,26,0.9285714285714286,0.8387096774193549,0.8813559322033898,1,10,52,False,False
+email,Regressão Logística,0.5,58,1,5,26,0.9629629629629629,0.8387096774193549,0.896551724137931,1,10,51,False,False
+email,Regressão Logística,0.6,59,0,5,26,1.0,0.8387096774193549,0.9122807017543859,1,10,50,False,False
+email,Regressão Logística,0.7,59,0,5,26,1.0,0.8387096774193549,0.9122807017543859,1,10,50,False,False

@@ -1,0 +1,6 @@
+﻿Conjunto,Modelo,Limiar,TN,FP,FN,TP,Precisao,Recall,F1,Custo_FP_unitario,Custo_FN_unitario,Custo_total_ilustrativo,Limiar_escolhido,Empatado_no_custo_minimo
+rede,Random Forest,0.3,399,0,0,51,1.0,1.0,1.0,1,10,0,True,True
+rede,Random Forest,0.4,399,0,0,51,1.0,1.0,1.0,1,10,0,False,True
+rede,Random Forest,0.5,399,0,0,51,1.0,1.0,1.0,1,10,0,False,True
+rede,Random Forest,0.6,399,0,0,51,1.0,1.0,1.0,1,10,0,False,True
+rede,Random Forest,0.7,399,0,1,50,1.0,0.9803921568627451,0.9900990099009901,1,10,10,False,False

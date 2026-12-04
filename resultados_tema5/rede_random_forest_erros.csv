@@ -1,0 +1,5 @@
+﻿indice_original,id_fluxo,timestamp,ip_origem,porta_destino,protocolo,servico,flag_ligacao,duracao_s,pacotes_enviados,pacotes_recebidos,bytes_enviados,bytes_recebidos,taxa_erro_syn,ligacoes_mesmo_host_2s,taxa_servicos_diferentes,portas_destino_distintas_60s,tentativas_login_falhadas,hora_do_dia,classe,ataque,valor_real,valor_previsto,probabilidade_ataque_phishing,limiar_utilizado,tipo_erro
+1283,F01284,2026-10-07 07:15:37,10.2.6.224,443,tcp,https,SF,0.08,1,1,128,825,0.068,2,0.166,2,0,7,normal,0,0,1,0.32538492063492064,0.3,Falso Positivo
+1624,F01625,2026-10-08 16:18:18,10.0.226.148,53,udp,dns,SF,1800.0,30,82,40000000,72369,0.018,3,0.085,1,0,2,normal,0,0,1,0.3214658397158397,0.3,Falso Positivo
+447,F00448,2026-10-03 09:18:33,10.1.186.87,53,udp,dns,SF,1800.0,11,10,40000000,15163,0.014,3,0.12,1,0,2,normal,0,0,1,0.31638250638250637,0.3,Falso Positivo
+2021,F02022,2026-10-10 13:30:12,10.3.126.30,80,tcp,http,SF,1800.0,7,7,40000000,420,0.022,10,0.077,2,0,2,normal,0,0,1,0.3198163873163873,0.3,Falso Positivo

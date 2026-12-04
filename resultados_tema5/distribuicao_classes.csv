@@ -1,0 +1,10 @@
+﻿Conjunto,Classe,Quantidade,Percentagem
+trafego_rede_binario,0,2659,88.63333333333333
+trafego_rede_binario,1,341,11.366666666666667
+trafego_rede_multiclasse,normal,2659,88.63333333333333
+trafego_rede_multiclasse,DoS,126,4.2
+trafego_rede_multiclasse,PortScan,98,3.266666666666666
+trafego_rede_multiclasse,BruteForce_SSH,75,2.5
+trafego_rede_multiclasse,Exfiltracao,42,1.4000000000000001
+emails_phishing,0,396,66.0
+emails_phishing,1,204,34.0

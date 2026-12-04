@@ -1,0 +1,2 @@
+﻿indice_original,id_fluxo,timestamp,ip_origem,porta_destino,protocolo,servico,flag_ligacao,duracao_s,pacotes_enviados,pacotes_recebidos,bytes_enviados,bytes_recebidos,taxa_erro_syn,ligacoes_mesmo_host_2s,taxa_servicos_diferentes,portas_destino_distintas_60s,tentativas_login_falhadas,hora_do_dia,classe,ataque,valor_real,valor_previsto,probabilidade_ataque_phishing,limiar_utilizado,tipo_erro
+903,F00904,2026-10-05 10:53:46,10.1.151.101,22,tcp,ssh,SF,7.03,126,106,24037,12046,0.01,5,0.109,1,0,10,normal,0,0,1,0.5876093422146551,0.3,Falso Positivo
